@@ -24,8 +24,8 @@ Frontend web application for **Keya Salon**, a role-based salon appointment book
 
 1. Clone this repository:
    ```bash
-   git clone <CLIENT_REPOSITORY_URL>
-   cd salonbook-client
+   git clone https://github.com/tharimakeya-dev/keya-salon-frontend.git
+   cd keya-salon-frontend
    ```
 2. Install dependencies:
    ```bash
@@ -47,13 +47,13 @@ Frontend web application for **Keya Salon**, a role-based salon appointment book
 | `NEXT_PUBLIC_API_URL` | Base URL of the Express backend API (e.g. `http://localhost:5000`) |
 | `MONGODB_URI` | MongoDB connection string (must match the server database) |
 | `BETTER_AUTH_SECRET` | Random secret string for Better Auth session signing |
-| `JWT_SECRET` | Shared secret matching `salonbook-server` for signing Express Bearer JWTs |
+| `JWT_SECRET` | Shared secret matching the backend server for signing Express Bearer JWTs |
 | `GOOGLE_CLIENT_ID` | Google OAuth 2.0 Client ID |
 | `GOOGLE_CLIENT_SECRET` | Google OAuth 2.0 Client Secret |
 
 ## How to Run Locally
 
-1. Ensure `salonbook-server` is running (default `http://localhost:5000`).
+1. Ensure the backend server (`keya-salon-backend`) is running (default `http://localhost:5000`).
 2. Start the Next.js development server:
    ```bash
    npm run dev
@@ -63,5 +63,6 @@ Frontend web application for **Keya Salon**, a role-based salon appointment book
 ## Project Links
 
 - **Live Website:** https://keya-salon-frontend.vercel.app
-- **Client Repository:** `<ADD_CLIENT_REPOSITORY_URL>`
-- **Server Repository:** `<ADD_SERVER_REPOSITORY_URL>`
+- **Live Server API:** https://keya-salon-backend.vercel.app
+- **Client Repository:** https://github.com/tharimakeya-dev/keya-salon-frontend
+- **Server Repository:** https://github.com/tharimakeya-dev/keya-salon-backend
