@@ -62,6 +62,6 @@ Frontend web application for **Keya Salon**, a role-based salon appointment book
 
 ## Project Links
 
-- **Live Website:** `<ADD_LIVE_WEBSITE_URL>`
+- **Live Website:** https://keya-salon-frontend.vercel.app
 - **Client Repository:** `<ADD_CLIENT_REPOSITORY_URL>`
 - **Server Repository:** `<ADD_SERVER_REPOSITORY_URL>`
