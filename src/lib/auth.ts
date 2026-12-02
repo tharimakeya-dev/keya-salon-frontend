@@ -27,12 +27,13 @@ function createAuthInstance() {
     )
   );
 
-  const googleClientId = process.env.GOOGLE_CLIENT_ID;
-  const googleClientSecret = process.env.GOOGLE_CLIENT_SECRET;
+  const googleClientId = process.env.GOOGLE_CLIENT_ID?.trim();
+  const googleClientSecret = process.env.GOOGLE_CLIENT_SECRET?.trim();
+  const secret = process.env.BETTER_AUTH_SECRET?.trim();
 
   return betterAuth({
     baseURL,
-    secret: process.env.BETTER_AUTH_SECRET,
+    secret,
     trustedOrigins,
     database: mongodbAdapter(db),
     user: {

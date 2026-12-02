@@ -2,12 +2,14 @@ import { NextResponse } from "next/server";
 import jwt from "jsonwebtoken";
 import { ObjectId } from "mongodb";
 import { getAuth } from "@/lib/auth";
-import { getDatabase } from "@/lib/mongodb";
+import { connectMongo, getDatabase } from "@/lib/mongodb";
 
+export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request) {
   try {
+    await connectMongo();
     const auth = getAuth();
     const session = await auth.api.getSession({
       headers: request.headers,
@@ -65,7 +67,7 @@ export async function GET(request: Request) {
       );
     }
 
-    const jwtSecret = process.env.JWT_SECRET;
+    const jwtSecret = process.env.JWT_SECRET?.trim();
     if (!jwtSecret) {
       return NextResponse.json(
         { success: false, message: "JWT_SECRET is not configured." },
